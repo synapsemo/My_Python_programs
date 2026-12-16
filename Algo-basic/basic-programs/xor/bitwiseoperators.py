@@ -1,0 +1,1 @@
+# Bitwise operators are useful in DSA when problems involve duplicates, missing numbers, binary representations, powers of 2, subsets and memory optimization.

@@ -34,7 +34,7 @@ after_iteration_1 = [2,1,89,234,6,2,7,2,67,73,6,53,73,53] #,start=1,end=13
 
 def sort_partitaion_arry(array,start,end):
     pivot = array[start]
-    pointer = start+ 1
+    pointer = start + 1
 
     while True:
         while pointer<=end and array[pointer]<=pivot:
