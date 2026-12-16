@@ -1,36 +1,27 @@
+# Prime numbers are whole numbers greater than 1 that have only two factors: 1 and the number itself. You can't divide them evenly by any other whole number
+
+
 # A factor is a whole number that divides into another number evenly, leaving no remainder.
 # Factors always come in pairs that multiply together to give the original number.
 
+# We run iterations only up to the square root because every larger factor has a smaller factor as its partner.
 
-# n = 20
-# primes = []
-# is_prime = [True] * (n + 1)
+def is_prime(n):
+    if n <= 1:
+        return False
 
-# for i in range(2, n + 1):
-#     if is_prime[i]:
-#         primes.append(i)
+    if n <=3:
+        return True
+        
+    if n % 2 == 0 or n % 3 == 0:
+        return False
 
-#     for p in primes:
-#         if i * p > n:
-#             break
-
-#         is_prime[i * p] = False
-
-#         if i % p == 0:
-#             break
-
-# print(primes)
-
-
-
-n = int(input("Enter a number: "))
-
-if n <= 1:
-    print("Not Prime")
-else:
-    for i in range(2, int(n**0.5) + 1):
+    # for i  in range(4, (n**0.5) + 1):
+    #     if n % i == 0:
+    #         return False
+    i = 5
+    while i * i <= n:
         if n % i == 0:
-            print("Not Prime")
-            break
-    else:
-        print("Prime")
+            return False
+        i += 1
+    return True
