@@ -87,10 +87,12 @@ class bst:
             self.data=node.data
             self.righttree=self.righttree.delete(node.data)
             return self.data
+
 def count(node):
     if node is None:
         return 0
     return 1+count(node.lefttree)+count(node.righttree)
+    
 root=bst(None)
 list=[5,75,25,24,4,1,3]
 for x in list:
